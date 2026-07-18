@@ -4,5 +4,5 @@
     <Platform Name="x86" />
   </Configurations>
   <Project Path="RemoteClient/RemoteClient.vcxproj" />
-  <Project Path="RemoteDesktopControlSystem/RemoteDesktopControlSystem.vcxproj" />
+  <Project Path="RemoteDesktopControlSystem/RemoteDesktopControlSystem.vcxproj" Id="7c48623b-6720-4c82-bc6b-618eb375d1cb" />
 </Solution>
