@@ -3,7 +3,11 @@
 
 #pragma comment(lib, "Ws2_32.lib")
 
-CServerSocket server;
+CServerSocket& CServerSocket::GetInstance()
+{
+    static CServerSocket instance;
+    return instance;
+}
 
 CServerSocket::CServerSocket()
 {
